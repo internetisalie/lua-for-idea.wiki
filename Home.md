@@ -1,4 +1,4 @@
-This code is based on a clone of the lua-for-idea project on BitBucket.
+This code is based on a clone of the [lua-for-idea](https://bitbucket.org/sylvanaar2/lua-for-idea/wiki/Home) project on BitBucket.
 
 Several features have been implemented / bugs fixed:
 * Don't fold the trailing ')' on the parameter list of a function
