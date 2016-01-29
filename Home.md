@@ -6,6 +6,8 @@ Several features have been implemented / bugs fixed:
   * Interpreter options
   * Working directory
   * Script arguments
+* Respect Darcula theme background in LuaJ window
 * Replace remdebug with mobdebug
   * Added variables tree
-* Respect Darcula theme background in LuaJ window
+
+![Variables View](https://bitbucket.org/repo/jga8o/images/1510150305-Lua-for-IDEA-MobDebug.png)
